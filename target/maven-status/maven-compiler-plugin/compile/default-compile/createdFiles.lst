@@ -1,0 +1,10 @@
+ua\vntu\courseplayer\service\DeviceMediaScanner$1.class
+ua\vntu\courseplayer\MainApp.class
+ua\vntu\courseplayer\model\MediaTrack.class
+ua\vntu\courseplayer\service\AlbumStorage.class
+ua\vntu\courseplayer\service\HistoryStorage$HistoryEntry.class
+module-info.class
+ua\vntu\courseplayer\ui\PlayerView.class
+ua\vntu\courseplayer\service\DeviceMediaScanner.class
+ua\vntu\courseplayer\service\AlbumStorage$AlbumData.class
+ua\vntu\courseplayer\service\HistoryStorage.class
